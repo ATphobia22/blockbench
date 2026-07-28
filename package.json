@@ -164,7 +164,7 @@
 		"dompurify": "^3.3.1",
 		"dotenv": "^16.5.0",
 		"electron": "^40.8.3",
-		"electron-builder": "^26.0.18",
+		"electron-builder": "^26.15.3",
 		"esbuild": "^0.25.8",
 		"esbuild-plugin-glsl": "^1.2.2",
 		"esbuild-vue": "^0.0.1",
